@@ -1,0 +1,58 @@
+.lord-header {
+    height: 80px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 0 40px;
+    background-color: #161b22; 
+    border-bottom: 1px solid #30363d;
+}
+
+.user-info h3 {
+    font-size: 1.1rem;
+    color: #ffffff;
+}
+
+.user-info p {
+    font-size: 0.75rem;
+    color: #00d2ff; 
+}
+
+.destaque{
+    color: #00d2ff;
+}
+
+.badge{
+    background-color: #00d2ff;
+    color: #ffffff;
+    padding: 6px 14px;
+    border-radius: 20px;
+    border: 1px solid #ffffff;
+    font-size: 11px;
+    font-weight: bold;
+    display: flex;
+    align-items: center;
+    gap: 6px;
+    white-space: nowrap;
+    cursor: pointer;
+}
+
+.notificacoes{
+    background-color: transparent;
+    border: none;
+    color: #00d2ff;
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    transition: color 0.2s;
+}
+
+.notificacoes:hover{
+    color: #259fba;
+}
+
+.header-actions{
+    display: flex;
+    align-items: center;
+    gap: 20px;
+}

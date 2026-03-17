@@ -1,0 +1,27 @@
+.lord-app {
+    display: flex;
+    min-height: 100vh;
+}
+
+.lord-main {
+    display: flex;
+    flex-direction: column;
+    flex: 1; 
+    width: 100%; 
+}
+
+.lord-content{
+    padding: 40px;
+}
+
+.section-title{
+    margin-bottom: 25px;
+    border-left: 4px solid #1f6feb;
+    padding-left: 15px;
+}
+
+.lord-grid{
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(250px, 1fr));
+    gap: 20px;
+}
