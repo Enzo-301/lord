@@ -1,9 +1,12 @@
 import './GameCard.css';
 import {Play} from 'lucide-react';
 
-export function GameCard({title, category, banner}){
+export function GameCard({title, category, banner, index}){
     return(
-        <div className="lord-card">
+        <div className="lord-card"
+            data-aos="fade-up"
+            data-aos-delay={index * 100}
+        >
 
             <img src={banner} alt={title} className='card-img'/>
 
@@ -17,5 +20,3 @@ export function GameCard({title, category, banner}){
         </div>
     )
 }
-
-//props - Properties ou Propriedades
